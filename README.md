@@ -2,7 +2,8 @@
 
 The objectives of this project are:
 
-- to simulate a basketball match and 
+- to simulate a basketball match and
+- 
 - to calibrate the simulation using data from an actual basketball league
 
 
@@ -12,9 +13,7 @@ We present a simplified microsimulation of the game mechanics:
 
 - The distribution of seconds a team has possession of the ball follows a Poisson distribution with a mean of 10 seconds. The max number of seconds for each possession is 24, as per the game regulations.
 
-- During a possession a team might not be able to complete an offence, with a probability of 0.25
-
-- If the team does complete an offence, they might score 0, 1, 2, or 3 points, with the followibg probabilities respectively: 0.75, 0.050, 0.150, 0.050
+- The probability for the home and away teams to score 0, 1, 2 or 3 points is 0.80, 0.050, 0.120, 0.030
 
 - Every time a team does not score, this leads to a change in possession.
 
