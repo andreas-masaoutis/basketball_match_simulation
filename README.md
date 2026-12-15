@@ -1,4 +1,4 @@
-# Simulating a basketball match
+# Simulating a basketball match -- WORK IN PROGRESS
 
 The objectives of this project are:
 
